@@ -132,5 +132,3 @@ The data this example handles is personal data. Captured phone numbers identify 
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
