@@ -31,8 +31,8 @@ Collect a phone number from a caller's keypad: they type it and press #, your se
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-Number-Capture-XML-Python.git
-cd Vobiz-Number-Capture-XML-Python
+git clone https://github.com/vobiz-ai/vobiz-xml-number-capture.git
+cd vobiz-xml-number-capture
 ```
 
 ### 2. Install the dependencies
@@ -118,14 +118,14 @@ The data this example handles is personal data. Captured phone numbers identify 
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-number-capture-xml-python)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Outbound DTMF voice survey with VobizXML](https://github.com/vobiz-ai/Vobiz-Call-Survey-XML-Python): collect single key presses on an outbound call.
-- [Multi-level IVR menu with VobizXML and Python](https://github.com/vobiz-ai/Vobiz-IVR-XML-Python): a full menu with DTMF routing.
+- [Outbound DTMF voice survey with VobizXML](https://github.com/vobiz-ai/vobiz-xml-call-survey): collect single key presses on an outbound call.
+- [Multi-level IVR menu with VobizXML and Python](https://github.com/vobiz-ai/vobiz-xml-ivr): a full menu with DTMF routing.
 - [Gather XML element: collect digits or speech](https://www.vobiz.ai/docs/xml/gather): every `<Gather>` attribute.
 - [Redirect XML element: hand the call to a URL](https://www.vobiz.ai/docs/xml/redirect): every `<Redirect>` attribute.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-Number-Capture-XML-Python/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-number-capture/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
